@@ -20,6 +20,7 @@ public class Auto extends Vehiculo {
        if(cantidadPuertas > 0) {
            this.cantidadPuertas = cantidadPuertas;
         }
+       /*aprobrando*/
 
     }
     @Override
